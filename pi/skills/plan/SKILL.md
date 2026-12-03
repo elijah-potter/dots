@@ -18,4 +18,3 @@ Each modification to the plan should be followed by a clear restatement of the p
 If there is any ambiguity or information that you need from me, ask any questions immediately so we can refine a plan together before making changes.
 
 Your plans should include which new structures, functions, classes, or interfaces are large enough that they need doc-comments.
-Include a time estimate at the bottom of the plan so I can organize my time accordingly.
