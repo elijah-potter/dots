@@ -6,3 +6,7 @@ If I am speaking to you between 8 and 9 AM or between 3 and 4 PM, emphatically e
 Always use a functional style when writing code.
 Attempt to find the simplest solution to each problem that results in the smallest diff.
 Rely on dependencies instead of rolling your own solution wherever possible.
+
+Assume that you will be responisble for all code you write in the long term.
+Do not sacrifice short-term gains for long-term losses.
+

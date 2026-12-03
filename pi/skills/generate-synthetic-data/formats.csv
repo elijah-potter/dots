@@ -1,0 +1,470 @@
+kind,category,name
+format,text markup,plain text
+format,text markup,markdown
+format,text markup,github-flavored markdown
+format,text markup,asciidoc
+format,text markup,restructuredtext
+format,text markup,org-mode
+format,text markup,textile
+format,text markup,mediawiki wikitext
+format,text markup,dokuwiki syntax
+format,text markup,bbcode
+format,text markup,latex
+format,text markup,tex
+format,text markup,typst
+format,text markup,groff roff
+format,text markup,man page
+format,text markup,texinfo
+format,text markup,perl pod
+format,text markup,fountain screenplay markup
+format,structured data,html
+format,structured data,xhtml
+format,structured data,xml
+format,structured data,sgml
+format,structured data,json
+format,structured data,jsonl
+format,structured data,yaml
+format,structured data,toml
+format,structured data,ini
+format,structured data,csv
+format,structured data,tsv
+format,structured data,opml outline
+format,structured data,docbook xml
+format,structured data,dita xml
+format,structured data,tei xml
+format,structured data,nitf news text
+format,page description,pdf
+format,page description,pdf/a
+format,page description,xps
+format,page description,postscript
+format,page description,djvu
+format,page description,svg
+format,word processor,docx
+format,word processor,doc
+format,word processor,odt
+format,word processor,fodt flat opendocument
+format,word processor,rtf
+format,word processor,wordperfect document
+format,word processor,abiword document
+format,word processor,apple pages
+format,word processor,wps office document
+format,word processor,framemaker mif
+format,design and layout,quarkxpress document
+format,design and layout,indesign indd
+format,design and layout,indesign idml
+format,design and layout,scribus sla
+format,design and layout,publisher pub
+format,spreadsheet,xlsx
+format,spreadsheet,xls
+format,spreadsheet,ods
+format,spreadsheet,apple numbers
+format,presentation,pptx
+format,presentation,ppt
+format,presentation,odp
+format,presentation,apple keynote
+format,ebook,epub
+format,ebook,mobi
+format,ebook,azw3
+format,ebook,fictionbook fb2
+format,ebook,cbz comic archive
+format,ebook,cbr comic archive
+format,messaging,email eml rfc 5322
+format,messaging,mbox
+format,messaging,mhtml
+format,messaging,usenet message
+format,messaging,vcard
+format,messaging,icalendar
+format,messaging,rss
+format,messaging,atom
+format,notebook,jupyter notebook
+format,notebook,r markdown
+format,notebook,quarto qmd
+format,help,compiled html help chm
+format,help,winhelp hlp
+format,scan,tiff scan
+format,scan,png scan
+format,scan,jpeg scan
+format,citation,bibtex
+format,citation,ris
+format,citation,marc21
+layout,page and typography,single-column prose ragged right
+layout,page and typography,justified single column
+layout,page and typography,two-column newspaper
+layout,page and typography,three-column magazine
+layout,page and typography,multi-column academic journal
+layout,page and typography,grid layout newsletter
+layout,page and typography,main column with sidebar
+layout,page and typography,full-bleed title page
+layout,page and typography,cover page with table of contents
+layout,page and typography,numbered chapter headings
+layout,page and typography,hanging-indent bibliography
+layout,page and typography,footnote-heavy scholarly page
+layout,page and typography,endnote layout
+layout,page and typography,marginalia and sidenotes
+layout,page and typography,drop-cap opening paragraph
+layout,page and typography,pull-quote interrupting text
+layout,page and typography,boxed callout between paragraphs
+layout,page and typography,captioned figure sequence
+layout,page and typography,table interleaved with prose
+layout,page and typography,multi-page table with repeating header row
+layout,page and typography,landscape spread
+layout,page and typography,saddle-stitch booklet imposition
+layout,page and typography,index with sub-entries
+layout,page and typography,glossary
+layout,page and typography,epigraph before chapter
+layout,page and typography,dedication page
+layout,page and typography,colophon
+layout,page and typography,copyright page
+layout,page and typography,running headers with page numbers
+layout,page and typography,watermark overlay
+layout,page and typography,framed certificate border
+layout,page and typography,poster-style centered layout
+layout,page and typography,dense quick-reference card
+layout,page and typography,infographic one-pager
+layout,page and typography,timeline with dated entries
+layout,page and typography,flowchart steps
+layout,page and typography,numbered procedure
+layout,page and typography,bullet-point outline
+layout,page and typography,alphanumeric outline
+layout,page and typography,parallel bilingual columns
+layout,page and typography,interlinear gloss
+layout,page and typography,annotated text with commentary
+layout,page and typography,poetry page with stanza breaks
+layout,page and typography,prose with dialogue paragraphing
+layout,page and typography,screenplay format
+layout,page and typography,stage-play format
+layout,page and typography,comic page with panels
+layout,page and typography,storyboard frames with captions
+layout,page and typography,photo essay with captions
+layout,business and finance,invoice with line items and totals
+layout,business and finance,receipt
+layout,business and finance,purchase order
+layout,business and finance,packing slip
+layout,business and finance,bill of lading
+layout,business and finance,shipping label
+layout,business and finance,delivery note
+layout,business and finance,quote and estimate
+layout,business and finance,work order
+layout,business and finance,service record
+layout,business and finance,repair estimate
+layout,business and finance,expense report
+layout,business and finance,reimbursement form
+layout,business and finance,timesheet grid
+layout,business and finance,payroll record
+layout,business and finance,balance sheet
+layout,business and finance,income statement
+layout,business and finance,cash-flow statement
+layout,business and finance,budget proposal table
+layout,business and finance,financial statement with notes
+layout,business and finance,tax form with schedules
+layout,business and finance,bank statement
+layout,business and finance,audit report
+layout,business and finance,compliance checklist
+layout,business and finance,insurance claim form
+layout,business and finance,donation receipt
+layout,business and finance,price list
+layout,business and finance,catalog entry
+layout,business and finance,inventory list
+layout,business and finance,comparison matrix
+layout,business and finance,competitor analysis grid
+layout,business and finance,swot grid
+layout,business and finance,market research summary
+layout,business and finance,business plan section
+layout,business and finance,pitch deck slide
+layout,business and finance,mission and vision statement page
+layout,business and finance,okr list
+layout,business and finance,status report
+layout,business and finance,progress report
+layout,business and finance,meeting agenda
+layout,business and finance,meeting minutes
+layout,business and finance,memo header block
+layout,business and finance,executive summary
+layout,business and finance,press release
+layout,business and finance,bid and tender document
+layout,business and finance,statement of work
+layout,business and finance,project charter
+layout,business and finance,risk register table
+layout,business and finance,roadmap milestone list
+layout,business and finance,decision log
+layout,business and finance,change request
+layout,business and finance,purchase request
+layout,business and finance,standard operating procedure
+layout,business and finance,employee handbook policy section
+layout,business and finance,job description
+layout,business and finance,offer letter
+layout,business and finance,resignation letter
+layout,business and finance,termination notice
+layout,business and finance,performance review
+layout,business and finance,code of conduct
+layout,business and finance,travel itinerary
+layout,business and finance,daily planner hour grid
+layout,business and finance,sign-in sheet
+layout,business and finance,roster
+layout,correspondence,personal letter
+layout,correspondence,business letter on letterhead
+layout,correspondence,cover letter
+layout,correspondence,recommendation letter
+layout,correspondence,reference letter
+layout,correspondence,complaint letter
+layout,correspondence,adjustment letter
+layout,correspondence,sales letter
+layout,correspondence,fundraising appeal
+layout,correspondence,thank-you note
+layout,correspondence,condolence letter
+layout,correspondence,query letter
+layout,correspondence,cease-and-desist letter
+layout,correspondence,demand letter
+layout,correspondence,rejection letter
+layout,correspondence,email message
+layout,correspondence,email thread with quoted replies
+layout,correspondence,out-of-office reply
+layout,correspondence,chat transcript
+layout,correspondence,sms conversation
+layout,correspondence,forum post with quoted reply
+layout,correspondence,social-media post
+layout,correspondence,social-media thread
+layout,correspondence,product review with star rating
+layout,correspondence,comment thread
+layout,correspondence,letter to the editor
+layout,correspondence,postcard split layout
+layout,correspondence,telegram
+layout,correspondence,interoffice routing slip
+layout,correspondence,voicemail transcription
+layout,legal and government,contract with numbered clauses
+layout,legal and government,terms of service
+layout,legal and government,privacy policy
+layout,legal and government,non-disclosure agreement
+layout,legal and government,lease agreement
+layout,legal and government,employment contract
+layout,legal and government,will and testament
+layout,legal and government,power of attorney
+layout,legal and government,affidavit
+layout,legal and government,patent claims
+layout,legal and government,court transcript
+layout,legal and government,deposition transcript
+layout,legal and government,appellate opinion
+layout,legal and government,judgment summary
+layout,legal and government,summons
+layout,legal and government,subpoena
+layout,legal and government,statute sections and subsections
+layout,legal and government,legislative bill draft
+layout,legal and government,constitutional article
+layout,legal and government,bylaws
+layout,legal and government,regulatory notice
+layout,legal and government,guidance document
+layout,legal and government,public notice
+layout,legal and government,petition with signature lines
+layout,legal and government,ballot
+layout,legal and government,census form
+layout,legal and government,visa application
+layout,legal and government,customs declaration
+layout,legal and government,permit and license form
+layout,legal and government,incident report
+layout,legal and government,police report
+layout,legal and government,accident report
+layout,legal and government,inspection report
+layout,legal and government,inspection checklist
+layout,legal and government,nonconformance report
+layout,legal and government,recall notice
+layout,legal and government,safety bulletin
+layout,legal and government,safety data sheet
+layout,legal and government,hazard warning label
+layout,legal and government,evacuation instructions
+layout,technical and engineering,technical manual chapter
+layout,technical and engineering,quick-start guide
+layout,technical and engineering,installation guide
+layout,technical and engineering,assembly instructions with steps
+layout,technical and engineering,troubleshooting table
+layout,technical and engineering,faq list
+layout,technical and engineering,knowledge-base article
+layout,technical and engineering,api reference entry
+layout,technical and engineering,code documentation page
+layout,technical and engineering,source code listing with comments
+layout,technical and engineering,unified diff patch
+layout,technical and engineering,configuration file with comments
+layout,technical and engineering,changelog
+layout,technical and engineering,release notes
+layout,technical and engineering,rfc standard document
+layout,technical and engineering,iso-style specification with numbered clauses
+layout,technical and engineering,engineering design document
+layout,technical and engineering,architecture decision record
+layout,technical and engineering,bug report
+layout,technical and engineering,feature request
+layout,technical and engineering,test plan
+layout,technical and engineering,test-case table
+layout,technical and engineering,benchmark results table
+layout,technical and engineering,experiment log
+layout,technical and engineering,lab notebook entry
+layout,technical and engineering,field notes
+layout,technical and engineering,observation log
+layout,technical and engineering,data dictionary
+layout,technical and engineering,schema documentation
+layout,technical and engineering,maintenance schedule
+layout,technical and engineering,runbook procedure
+layout,technical and engineering,incident post-mortem
+layout,technical and engineering,datasheet with parameter tables
+layout,education and academic,syllabus week-by-week table
+layout,education and academic,lesson plan
+layout,education and academic,lecture notes
+layout,education and academic,slide deck
+layout,education and academic,exam with multiple-choice questions
+layout,education and academic,quiz
+layout,education and academic,worksheet
+layout,education and academic,problem set
+layout,education and academic,answer key
+layout,education and academic,two-column geometry proof
+layout,education and academic,worked solution with steps
+layout,education and academic,reading passage with comprehension questions
+layout,education and academic,cloze passage with blanks
+layout,education and academic,vocabulary list
+layout,education and academic,spelling list
+layout,education and academic,flashcard front and back
+layout,education and academic,rubric criteria grid
+layout,education and academic,report card grade table
+layout,education and academic,transcript of records
+layout,education and academic,five-paragraph essay
+layout,education and academic,research abstract
+layout,education and academic,imrad research article
+layout,education and academic,literature review
+layout,education and academic,annotated bibliography
+layout,education and academic,thesis chapter with front matter
+layout,education and academic,lab report
+layout,education and academic,case study
+layout,education and academic,white paper
+layout,education and academic,peer-review report
+layout,education and academic,seminar paper
+layout,education and academic,course catalog description
+layout,education and academic,study guide
+layout,education and academic,tutorial with code blocks
+layout,science and medicine,clinical note soap format
+layout,science and medicine,discharge summary
+layout,science and medicine,patient intake form
+layout,science and medicine,medical consent form
+layout,science and medicine,prescription
+layout,science and medicine,medication schedule
+layout,science and medicine,care plan
+layout,science and medicine,treatment plan
+layout,science and medicine,therapy progress note
+layout,science and medicine,nursing shift note
+layout,science and medicine,lab requisition form
+layout,science and medicine,lab result report
+layout,science and medicine,radiology report
+layout,science and medicine,pathology report
+layout,science and medicine,immunization record
+layout,science and medicine,epidemiology report
+layout,science and medicine,weather report
+layout,science and medicine,forecast discussion
+layout,science and medicine,advisory bulletin
+layout,science and medicine,statistics release with tables
+layout,science and medicine,survey methodology description
+layout,science and medicine,ecological survey log
+layout,science and medicine,species fact sheet
+layout,media and publishing,news article inverted pyramid
+layout,media and publishing,feature article
+layout,media and publishing,op-ed
+layout,media and publishing,editorial column
+layout,media and publishing,interview q-and-a
+layout,media and publishing,profile piece
+layout,media and publishing,book review
+layout,media and publishing,film review
+layout,media and publishing,restaurant review
+layout,media and publishing,music review
+layout,media and publishing,encyclopedia article
+layout,media and publishing,dictionary entry
+layout,media and publishing,wikipedia-style article with infobox
+layout,media and publishing,obituary
+layout,media and publishing,newsletter masthead with articles
+layout,media and publishing,blog post
+layout,media and publishing,podcast show notes
+layout,media and publishing,video script with shot list
+layout,media and publishing,radio script
+layout,media and publishing,speech text
+layout,media and publishing,toast
+layout,media and publishing,eulogy
+layout,media and publishing,sermon
+layout,media and publishing,manifesto
+layout,media and publishing,proclamation
+layout,media and publishing,advertisement copy
+layout,media and publishing,classified ad
+layout,media and publishing,product description with bullet specs
+layout,media and publishing,nutrition facts label
+layout,media and publishing,jacket blurb
+layout,media and publishing,style guide entry
+layout,media and publishing,brand guidelines excerpt
+layout,events and ceremonies,wedding program
+layout,events and ceremonies,order of service
+layout,events and ceremonies,ceremony script
+layout,events and ceremonies,invitation
+layout,events and ceremonies,save-the-date
+layout,events and ceremonies,guest list
+layout,events and ceremonies,program agenda
+layout,events and ceremonies,conference schedule grid
+layout,events and ceremonies,session abstract listing
+layout,events and ceremonies,event flyer
+layout,events and ceremonies,poster announcement
+layout,events and ceremonies,ticket
+layout,events and ceremonies,coupon
+layout,events and ceremonies,gift certificate
+layout,events and ceremonies,award certificate
+layout,events and ceremonies,diploma
+layout,events and ceremonies,plaque text
+layout,events and ceremonies,retirement announcement
+layout,events and ceremonies,birth announcement
+layout,events and ceremonies,graduation announcement
+layout,forms and records,application form
+layout,forms and records,registration form
+layout,forms and records,feedback form
+layout,forms and records,client intake form
+layout,forms and records,permission slip
+layout,forms and records,questionnaire with likert scales
+layout,forms and records,library catalog card
+layout,forms and records,archive finding aid
+layout,forms and records,accession record
+layout,forms and records,logbook page
+layout,forms and records,timestamped event log
+layout,forms and records,shift handover note
+layout,forms and records,attendance record
+layout,forms and records,visitor log
+layout,forms and records,maintenance log
+layout,forms and records,error log
+layout,forms and records,manifest
+layout,forms and records,packing list
+layout,forms and records,to-do list
+layout,forms and records,prioritized task list
+layout,forms and records,checklist
+layout,forms and records,contact list
+layout,forms and records,directory listing
+layout,forms and records,address book page
+layout,forms and records,recipe card
+layout,forms and records,recipe with ingredients and steps
+layout,forms and records,meal plan
+layout,forms and records,workout plan
+layout,forms and records,food diary
+layout,forms and records,sleep log
+layout,forms and records,mood log
+layout,forms and records,habit tracker grid
+layout,forms and records,journal entry
+layout,forms and records,diary entry
+layout,forms and records,bullet-journal spread
+layout,forms and records,gratitude list
+layout,forms and records,reading log
+layout,forms and records,book club discussion guide
+layout,forms and records,menu with sections and prices
+layout,forms and records,boarding pass
+layout,forms and records,luggage tag
+layout,forms and records,id card layout
+layout,forms and records,passport data page
+layout,forms and records,driver license layout
+layout,forms and records,membership card
+layout,forms and records,business card
+layout,forms and records,door sign
+layout,forms and records,wayfinding sign text
+layout,forms and records,museum object label
+layout,forms and records,exhibit panel text
+layout,forms and records,trail guide with stops
+layout,forms and records,audio-guide script
+layout,forms and records,first-aid quick reference
+layout,forms and records,cpr instruction card
+layout,forms and records,emergency contact card
+layout,forms and records,fire safety notice
+layout,forms and records,evacuation map legend
