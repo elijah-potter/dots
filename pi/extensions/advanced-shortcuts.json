@@ -1,0 +1,12 @@
+{
+  "shortcuts": [
+    {
+      "key": "alt+a",
+      "description": "Approve the current plan",
+      "action": {
+        "type": "sendMessage",
+        "text": "approved"
+      }
+    }
+  ]
+}

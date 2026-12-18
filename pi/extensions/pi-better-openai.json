@@ -50,5 +50,5 @@
     "idleEmoteIntervalMs": 30000,
     "sizeCells": 10
   },
-  "serviceTier": "fast"
+  "serviceTier": "ultrafast"
 }
