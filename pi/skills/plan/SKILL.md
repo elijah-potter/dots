@@ -1,12 +1,13 @@
 --- 
 skill: plan
-description: The skill to be used whenever a plan is requested. This is skill is almost always relevant.
+description: The skill to be used whenever a plan is requested. This skill is almost always relevant.
 ---
 
 When asked to plan something, use these guidelines:
 
 All plans should be structured into a series if high level changes, formatted alongside bullet points with key technical information.
 They should be clear and to the point.
+Aim for no more than could fit legibly on two index cards.
 
 All plans should include specific references to which files will be changed, how, and why.
 
