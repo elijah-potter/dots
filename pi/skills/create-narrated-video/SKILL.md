@@ -34,5 +34,6 @@ Here are some tips for how to excel at some relevant tasks:
     - Remove unnecessary empty segments of audio.
     - Match text and movement precisely to the exact words and cadence of the primary speaker.
 - If the video has a primary speaker, ask for that person's script.
-- Use JavaScript to generate the primary video elements, including text, iconography, and motion.
+- Use Blender wherever possible.
+- If Blender is not available, use JavaScript to generate the primary video elements, including text, iconography, and motion.
 - Make sure it is clear what the target audience 
