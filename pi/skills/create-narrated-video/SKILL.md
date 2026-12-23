@@ -37,3 +37,11 @@ Here are some tips for how to excel at some relevant tasks:
 - Use Blender wherever possible.
 - If Blender is not available, use JavaScript to generate the primary video elements, including text, iconography, and motion.
 - Make sure it is clear what the target audience 
+
+## References
+
+You may use these videos as inspiration:
+
+- https://www.youtube.com/watch?v=TDC7eVrkduY
+- https://www.youtube.com/watch?v=DVnOD8TsAwQ
+- https://www.youtube.com/watch?v=_PU49-_qQoI
