@@ -36,7 +36,6 @@ Here are some tips for how to excel at some relevant tasks:
 - If the video has a primary speaker, ask for that person's script.
 - Use Blender wherever possible.
 - If Blender is not available, use JavaScript to generate the primary video elements, including text, iconography, and motion.
-- Make sure it is clear what the target audience 
 
 ## References
 
