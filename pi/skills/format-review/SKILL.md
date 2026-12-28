@@ -36,4 +36,4 @@ Verdict: __{Your overall verdict. Is it good to go?}__
 In the "Checks" section, feel free to add more information if you don't think the labels describe the check well enough.
 Offer to make an edit to the check's label in the code to improve legibility.
 Include whether each check passed.
-If you think tests should be added, add them in a local copy of the code and run them. Include the result in the table.
+If you think tests should be added, add them in a local copy of the code and run them. Include the results in the table. You do not need approval to run these propective tests.
