@@ -1,8 +1,9 @@
 ---
-description: Read all open PRs and filter using guided judgement.
+skill: pr-triage
+description: Used when triaging PRs on a repository.
 ---
 
-Using the `gh` command, read all open PRs and issues. Produce three lists.
+When triaging PRs on a repository, use this layout to simplify readibility for the user.
 
 Neither list should:
 - Include draft PRs.
@@ -22,10 +23,7 @@ Provide:
 - Whether the PR will close any issues.
 - The PR's URL
 
-If a PR is written by an agent, it is in-policy to declare so in the description.
-Do not include PRs written primarily agents, unless there are no other PRs remaining to fill the quota.
-
-Prioritize PRs that will close many issues and prioritize PRs for which my attention has been specifically requested.
+Prioritize PRs that will close many issues and prioritize PRs for which the user's attention has been specifically requested.
 
 The goal here is to sample from the Pareto frontier of PRs that take time to review but also have the highest impact.
 Please use judgment to identify PRs that (for the given amount of effort needed to review) return the highest end-impact for the user.
@@ -34,4 +32,4 @@ The third list should contain the PRs that are most eligible to be closed withou
 They may violate our agent policy (AGENT_POLICY.md), or they may be duplicates of another PR, for example.
 This list should contain 5 items.
 
-If more items are requested (i.e. if I say "more"), produce lists of similar sizes with fresh items.
+If more items are requested (i.e. if the user says "more"), produce lists of similar sizes with fresh items.
