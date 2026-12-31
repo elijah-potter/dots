@@ -1,0 +1,73 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "basalt": {
+      "baseUrl": "http://localhost:9090/v1",
+      "api": "openai-completions",
+      "apiKey": "basalt",
+      "models": [
+        {
+          "id": "Qwen4-35B-A3B",
+          "name": "Qwen4 35B A3B (Basalt)",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": null,
+            "medium": "medium",
+            "high": null,
+            "xhigh": "xhigh",
+            "max": null
+          },
+          "input": ["text", "image"],
+          "contextWindow": 262144,
+          "maxTokens": 8192
+        },
+        {
+          "id": "Gemma 4",
+          "name": "Gemma 4 26B A4B (Basalt)",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "medium": null,
+            "high": null
+          },
+          "compat": {
+            "thinkingFormat": "chat-template",
+            "chatTemplateKwargs": {
+              "enable_thinking": { "$var": "thinking.enabled" }
+            }
+          },
+          "input": ["text", "image"],
+          "contextWindow": 262144
+        }
+      ]
+    },
+    "openai": {
+      "modelOverrides": {
+        "gpt-6.3-astra": {
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": null,
+            "medium": "medium",
+            "high": null,
+            "xhigh": "xhigh",
+            "max": null
+          }
+        },
+        "gpt-6.2-sol": {
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": null,
+            "medium": "medium",
+            "high": null,
+            "xhigh": "xhigh",
+            "max": null
+          }
+        }
+      }
+    }
+  }
+}
