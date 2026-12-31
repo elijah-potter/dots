@@ -1,6 +1,7 @@
 Acquired's
 Amdahl's
 Andrej
+Astra's
 Asynchrony
 Backman
 Balancers
@@ -12,6 +13,7 @@ Demis
 Disambiguated
 Drucker
 Eghbal
+FLAC
 Frankl's
 Fredrik
 Garmus
@@ -22,6 +24,7 @@ Hassabis
 Hrper's
 IO
 IUPAC
+Idiomaticity
 Infographics
 Isaacson's
 Karpathy
@@ -58,6 +61,7 @@ TextEdit
 Throughline
 Treebank
 UPOS
+Ungoogled
 Valienté
 WebView
 Weirpack
