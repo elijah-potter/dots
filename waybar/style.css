@@ -19,6 +19,23 @@ window {
   padding: 0px 10px;
 }
 
+#custom-basalt {
+  min-width: 72px;
+  color: #999999;
+}
+
+#custom-basalt.active {
+  color: #98c379;
+}
+
+#custom-basalt.activating, #custom-basalt.deactivating, #custom-basalt.reloading {
+  color: #e5c07b;
+}
+
+#custom-basalt.failed {
+  color: #e06c75;
+}
+
 #tray menu {
   background-color: #303030;
 }

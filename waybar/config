@@ -16,6 +16,7 @@
     "custom/harper_count",
     "custom/harper_obsidian_count",
     "custom/prs",
+    "custom/basalt",
     "network",
     "custom/wattage",
     "battery",
@@ -83,8 +84,15 @@
     "exec": "node $HOME/.config/waybar/prs.js",
     "interval": 600
   },
+  "custom/basalt": {
+    "exec": "$HOME/.config/waybar/basalt.sh",
+    "return-type": "json",
+    "interval": 2,
+    "on-click": "$HOME/.config/waybar/basalt.sh toggle",
+    "on-click-right": "systemctl --user --no-block restart basalt.service"
+  },
   "custom/wattage": {
-    "exec": "awk 'BEGIN { getline c < \"/sys/class/power_supply/BAT0/current_now\"; getline v < \"/sys/class/power_supply/BAT0/voltage_now\"; printf \"%.1f W\\n\", c*v/1000000000000 }'",
+    "exec": "awk 'BEGIN { getline c < \"/sys/class/power_supply/BAT1/current_now\"; getline v < \"/sys/class/power_supply/BAT1/voltage_now\"; printf \"%.1f W\\n\", c*v/1000000000000 }'",
     "interval": 2,
     "format": "󰚥 {}"
   },

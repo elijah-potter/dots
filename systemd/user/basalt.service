@@ -1,0 +1,11 @@
+[Unit]
+Description=Basalt inference server
+
+[Service]
+WorkingDirectory=%h/Basalt/models
+ExecStart=%h/Basalt/models/start.sh
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=default.target
