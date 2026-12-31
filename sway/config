@@ -18,6 +18,7 @@ bindsym XF86AudioPlay exec playerctl play-pause
 bindsym $mod+Return exec $term
 # bindsym $mod+e exec $browser
 bindsym $mod+space exec $picker
+bindsym $mod+w exec grim -g "$(slurp)" - | wl-copy
 
 # Modify the size and position of windows with $mod + Mouse
 floating_modifier $mod normal
@@ -78,8 +79,8 @@ bindsym $mod+f fullscreen
 
 bindsym $mod+Shift+space floating toggle
 
-bindsym $mod+g output eDP-1 disable 
-bindsym $mod+y output eDP-1 enable
+bindsym $mod+g output eDP-2 disable 
+bindsym $mod+y output eDP-2 enable
 
 mode "resize" {
     bindsym $left resize shrink width 30px
