@@ -89,3 +89,6 @@ simple-update-notifier
 uv
 mozilla
 comfy-cli
+comfyui-desktop-2
+composer
+QtProject.conf
